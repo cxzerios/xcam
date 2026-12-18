@@ -1,0 +1,41 @@
+<UserControl x:Class="XCam.UI.SceneArtwork" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Focusable="False" IsHitTestVisible="False">
+ <Viewbox Stretch="UniformToFill" ClipToBounds="True"><Canvas Width="1000" Height="660" ClipToBounds="True">
+  <Canvas.Background><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#647F7A"/><GradientStop Color="#B8BC9C" Offset="0.5"/><GradientStop Color="#DACCA5" Offset="1"/></LinearGradientBrush></Canvas.Background>
+  <Ellipse Canvas.Left="678" Canvas.Top="98" Width="119" Height="119" Fill="#F4D9A6"/>
+  <Path Data="M0,283 L126,236 253,269 399,209 588,261 746,235 1000,287 1000,460 0,460Z" Fill="#61796B"/>
+  <Path Data="M0,319 L176,280 347,317 505,267 705,314 862,280 1000,316 1000,460 0,460Z" Fill="#456357"/>
+  <Path Data="M0,397 L1000,351 1000,660 0,660Z" Fill="#7E8B68"/>
+  <Path Data="M0,472 L1000,417 1000,660 0,660Z" Fill="#8A8868"/>
+  <Path Data="M261,220 L702,220 702,453 261,453Z" Fill="#C4AD85"/>
+  <Path Data="M702,220 L848,280 848,479 702,453Z" Fill="#877C5F"/>
+  <Path Data="M230,203 L707,203 863,265 848,280 702,220 230,220Z" Fill="#D8C8A4"/>
+  <Rectangle Canvas.Left="306" Canvas.Top="267" Width="350" Height="169" Fill="#1C3933"/>
+  <Rectangle Canvas.Left="316" Canvas.Top="277" Width="330" Height="149"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#526E5E"/><GradientStop Color="#19382F" Offset="1"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+  <Rectangle Canvas.Left="418" Canvas.Top="270" Width="4" Height="166" Fill="#A79772"/><Rectangle Canvas.Left="532" Canvas.Top="270" Width="4" Height="166" Fill="#A79772"/>
+  <Rectangle Canvas.Left="348" Canvas.Top="375" Width="40" Height="61" Fill="#AB9C72"/>
+  <Path Data="M306,277 L498,277 316,420 316,366Z" Fill="#A1AF8E" Opacity="0.15"/>
+  <Rectangle Canvas.Left="729" Canvas.Top="302" Width="66" Height="90" Fill="#243E32"/>
+  <Path Data="M215,453 L716,453 848,479 352,499Z" Fill="#D5C5A1"/>
+  <Path Data="M238,468 L715,468 784,484 310,512Z" Fill="#BEAD87"/>
+  <Path Data="M368,520 L800,489 983,577 503,632Z" Fill="#C5BD98"/>
+  <Path Data="M399,529 L795,502 940,571 514,617Z" Fill="#3C7E72"/>
+  <Path Data="M428,539 L786,515 898,567 519,603Z" Fill="#69A68F"/>
+  <Path Data="M460,543 L788,524 M480,558 L815,539 M500,575 L844,556 M522,593 L872,574" Stroke="#A6C8A4" StrokeThickness="1.5" Opacity="0.5"/>
+  <Path Data="M0,594 L212,461 315,477 76,660 0,660Z" Fill="#485E43"/>
+  <Path Data="M142,0 L151,165 187,374 174,475 159,476 167,370 129,165 113,0Z" Fill="#344936"/>
+  <Path Data="M140,115 C190,44 261,28 332,70 C257,58 203,90 145,129Z" Fill="#1E4434"/>
+  <Path Data="M139,115 C199,81 290,103 323,163 C249,126 196,119 142,130Z" Fill="#244E39"/>
+  <Path Data="M139,115 C68,65 18,91 0,145 C47,121 86,121 139,130Z" Fill="#244E39"/>
+  <Path Data="M139,115 C194,152 197,210 174,257 C164,198 147,154 133,130Z" Fill="#1E4434"/>
+  <Path Data="M139,115 C105,133 56,175 47,216 C37,162 74,118 133,111Z" Fill="#163F30"/>
+  <Path Data="M978,215 C900,265 917,370 884,488 L908,494 C936,387 943,297 995,243Z" Fill="#334934"/>
+  <Path Data="M963,239 C905,165 834,163 773,195 C859,188 907,219 963,249Z" Fill="#204836"/>
+  <Path Data="M963,239 C940,172 969,98 1000,62 L1000,124 C978,178 976,204 976,241Z" Fill="#244D39"/>
+  <Path Data="M963,239 C900,245 846,294 832,347 C881,299 922,270 974,254Z" Fill="#183E2E"/>
+  <Path Data="M963,239 C990,260 1003,317 1000,359 L1000,250Z" Fill="#153D2E"/>
+  <Path Data="M177,473 L626,558 547,565 153,478Z" Fill="#405540" Opacity="0.55"/>
+  <Path Data="M13,660 C19,578 75,531 150,551 C184,522 230,555 235,660Z" Fill="#203F2D"/>
+  <Path Data="M900,660 C854,585 887,538 949,526 C967,491 1000,500 1000,500 L1000,660Z" Fill="#294832"/>
+  <Rectangle Width="1000" Height="660"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#15070F0C"/><GradientStop Color="#00000000" Offset="0.6"/><GradientStop Color="#40070F0C" Offset="1"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+ </Canvas></Viewbox>
+</UserControl>

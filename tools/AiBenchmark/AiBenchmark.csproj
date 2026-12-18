@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><PlatformTarget>x64</PlatformTarget><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+ <PropertyGroup Condition="'$(Baseline)' == 'true'"><DefineConstants>$(DefineConstants);BASELINE</DefineConstants></PropertyGroup>
+ <ItemGroup><Compile Include="Program.cs"/><Compile Include="VideoReplay.cs"/><Compile Include="..\..\XCam\Interop\VideoNative.cs" Link="VideoNative.cs"/><Compile Include="..\..\XCam\Controls\VideoSurface.cs" Link="VideoSurface.cs"/><Compile Include="..\..\XCam\Controls\ViewportClipping.cs" Link="ViewportClipping.cs"/><None Include="..\..\XCam\Native\win-x64\*.dll" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/><None Include="..\..\XCam\DiagnosticSamples\*" Link="DiagnosticSamples\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/><PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.23.2"/><None Include="..\..\XCam\Models\AI\*.onnx" Link="Models\AI\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/></ItemGroup>
+ <ItemGroup Condition="'$(Baseline)' == 'true'"><Compile Include="Baseline\*.cs"/></ItemGroup>
+ <ItemGroup Condition="'$(Baseline)' != 'true'"><Compile Include="..\..\XCam\Services\PersonDetection.cs" Link="PersonDetection.cs"/><Compile Include="..\..\XCam\Services\AiOptions.cs" Link="AiOptions.cs"/></ItemGroup>
+</Project>
+

@@ -1,0 +1,9 @@
+.vs/
+**/bin/
+**/obj/
+native/build/
+native/vendor/ffmpeg-package/
+native/vendor/*.zip
+backups/
+*.user
+artifacts/

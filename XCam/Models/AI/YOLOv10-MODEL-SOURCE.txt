@@ -1,0 +1,8 @@
+YOLOv10 Small official ONNX weights
+Release: https://github.com/THU-MIG/yolov10/releases/tag/v1.1
+Download: https://github.com/THU-MIG/yolov10/releases/download/v1.1/yolov10s.onnx
+Source: https://github.com/THU-MIG/yolov10
+SHA-256: EC2BF6E0B3D29B7CECF16B31A42469FFF8210325CBBFBBD801E9382E21A07B8D
+License: upstream AGPL-3.0, included in YOLOv10-LICENSE.txt
+Input: float32 RGB [1,3,640,640], normalized /255, centered 114 letterbox
+Output: float32 [1,300,6], x1,y1,x2,y2,score,COCO class ID

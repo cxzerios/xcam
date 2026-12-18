@@ -1,0 +1,16 @@
+<UserControl x:Class="XCam.Controls.CameraSettingRow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Border BorderBrush="{DynamicResource Stroke}" BorderThickness="0,0,0,1" Padding="0,13">
+  <Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="240"/><ColumnDefinition Width="72"/></Grid.ColumnDefinitions>
+   <StackPanel Margin="0,0,20,0" VerticalAlignment="Center"><TextBlock x:Name="NameText" FontSize="13" FontWeight="SemiBold"/><TextBlock x:Name="HelpText" Style="{StaticResource Caption}" FontSize="10" Margin="0,5,0,0" Visibility="Collapsed"/></StackPanel>
+   <Grid Grid.Column="1" VerticalAlignment="Center">
+    <CheckBox x:Name="BooleanInput" Content="Enabled" Visibility="Collapsed"/>
+    <ComboBox x:Name="ChoiceInput" DisplayMemberPath="Name" SelectedValuePath="Value" Visibility="Collapsed" FontSize="12"/>
+    <TextBox x:Name="ValueInput" Visibility="Collapsed" FontSize="12" MaxLength="256"/>
+    <TextBlock x:Name="ReadOnlyValue" Visibility="Collapsed" Foreground="{DynamicResource Muted}" FontSize="12" TextWrapping="Wrap" MaxHeight="90" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
+   </Grid>
+   <Button x:Name="ApplyButton" Grid.Column="2" Content="Apply" Style="{StaticResource Quiet}" Padding="10,8" MinHeight="34" FontSize="11" Margin="10,0,0,0" VerticalAlignment="Center" Click="Apply_Click"/>
+  </Grid>
+ </Border>
+</UserControl>
